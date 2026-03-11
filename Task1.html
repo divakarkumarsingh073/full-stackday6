@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="ap">
+    <h1 id="heading-id">Welcome to JavaScript Tutorial</h1>
+    <button id="submit">Submit</button>
+    <p id="text">javascript tutorial</p>
+    <script>
+        const heading = document.getElementById("heading-id");
+        const submitButton = document.getElementById("submit");
+        const bodyElement = document.getElementById("ap");
+
+        console.log(heading);
+        heading.innerText = "This is not a heading tag.";
+        heading.style.color = "blue";
+        submitButton.addEventListener("click", function() {
+             submitButton.innerText = "Click Me";
+        submitButton.disabled = true;
+        heading.style.color = "yellow";
+            bodyElement.style.backgroundColor = "orange";
+            bodyElement.style.color = "white";
+        });
+            
+    
+    </script>
+</body>
+</html>
+
+
+
